@@ -187,6 +187,9 @@ button { cursor: pointer; }
 .header-actions { display: flex; align-items: center; gap: 7px; }
 .icon-button { width: 34px; height: 34px; border: 1px solid #eeeaf3; border-radius: 8px; background: white; display: grid; place-items: center; color: #8d899c; position: relative; }
 .icon-button svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+.icon-button.is-listening { color: #d65b76; border-color: #f0c5d0; background: #fff5f7; }
+.voice-status { display: none; margin: -4px 0 8px; color: #77738e; font-size: 9px; }
+.voice-status.visible { display: block; }
 .notification::after { content: ""; width: 5px; height: 5px; border-radius: 50%; background: #ee7a78; border: 2px solid white; position: absolute; right: 6px; top: 5px; }
 .profile { width: 34px; height: 34px; border-radius: 50%; background: #dbe1cf; display: grid; place-items: center; font-size: 10px; font-weight: 800; color: #59634b; margin-left: 2px; }
 .metric-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; height: 130px; }

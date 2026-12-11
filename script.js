@@ -55,6 +55,67 @@ document.getElementById("range-select").addEventListener("change", (event) => {
   document.querySelector(".chart-card .card-header strong").textContent = amount;
 });
 
+const voiceButton = document.getElementById("voice-button");
+const voiceStatus = document.getElementById("voice-status");
+const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+let recognition;
+
+function showVoiceStatus(message) {
+  voiceStatus.textContent = message;
+  voiceStatus.classList.add("visible");
+}
+
+if (SpeechRecognition) {
+  recognition = new SpeechRecognition();
+  recognition.lang = "en-US";
+  recognition.interimResults = false;
+  recognition.continuous = false;
+
+  recognition.onstart = () => {
+    voiceButton.classList.add("is-listening");
+    voiceButton.setAttribute("aria-label", "Stop voice input");
+    voiceButton.title = "Stop voice input";
+    showVoiceStatus("Listening… Say overview, analytics, team, or tasks.");
+  };
+  recognition.onresult = (event) => {
+    const transcript = event.results[0][0].transcript.trim();
+    const view = transcript.toLowerCase().match(/\b(overview|analytics|team|tasks)\b/)?.[0];
+    if (view) {
+      document.querySelector(`.side-item[data-view="${view}"]`)?.click();
+      showVoiceStatus(`Switched to ${view}. Heard: “${transcript}”`);
+    } else {
+      showVoiceStatus(`Heard: “${transcript}”`);
+    }
+  };
+  recognition.onerror = (event) => {
+    const message = event.error === "not-allowed"
+      ? "Microphone access was denied. Allow it in your browser settings to use voice input."
+      : `Voice input error: ${event.error}.`;
+    showVoiceStatus(message);
+  };
+  recognition.onend = () => {
+    voiceButton.classList.remove("is-listening");
+    voiceButton.setAttribute("aria-label", "Start voice input");
+    voiceButton.title = "Start voice input";
+  };
+
+  voiceButton.addEventListener("click", () => {
+    if (voiceButton.classList.contains("is-listening")) {
+      recognition.stop();
+    } else {
+      try {
+        recognition.start();
+      } catch (error) {
+        if (error.name !== "InvalidStateError") throw error;
+      }
+    }
+  });
+} else {
+  voiceButton.addEventListener("click", () => {
+    showVoiceStatus("Voice input isn’t supported by this browser. Try a recent version of Chrome.");
+  });
+}
+
 document.getElementById("watch-demo").addEventListener("click", () => {
   document.querySelector(".dashboard-shell").animate(
     [
