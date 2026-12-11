@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Arc is a modern SaaS analytics demo." />
+    <title>Arc - Your team, in sync</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%237165dc%22/><path d=%22M8 9h8v14H8zm8 0h8v8h-8z%22 fill=%22white%22/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Arc home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+          <span>Arc</span>
+        </a>
+        <button class="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#product">Product</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#customers">Customers</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div class="nav-actions">
+          <button class="text-button" type="button">Sign in</button>
+          <button class="primary-button small" type="button" data-open-modal>Start for free</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="product">
+        <div class="hero-glow"></div>
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Built for modern teams</div>
+          <h1>Turn busywork into<br /><span>breakthroughs.</span></h1>
+          <p>Plan projects, automate routine tasks, and make every decision with confidence—all in one beautiful workspace.</p>
+          <div class="hero-actions">
+            <button class="primary-button" type="button" data-open-modal>Start for free <span aria-hidden="true">→</span></button>
+            <button class="demo-button" type="button" id="watch-demo"><span class="play" aria-hidden="true">▶</span> Watch demo</button>
+          </div>
+          <div class="proof">
+            <div class="avatars" aria-label="Customer avatars">
+              <span class="avatar avatar-1">JL</span>
+              <span class="avatar avatar-2">MK</span>
+              <span class="avatar avatar-3">AR</span>
+              <span class="avatar avatar-4">SN</span>
+            </div>
+            <div><div class="stars">★★★★★</div><span>4.9 from 2,000+ teams</span></div>
+          </div>
+        </div>
+
+        <div class="dashboard-shell" aria-label="Interactive Arc dashboard preview">
+          <aside class="app-sidebar">
+            <div class="app-logo"><span class="brand-mark mini" aria-hidden="true"><span></span><span></span></span></div>
+            <button class="side-item active" type="button" aria-label="Overview" data-view="overview">
+              <svg viewBox="0 0 24 24"><path d="M4 13h6V4H4v9Zm0 7h6v-4H4v4Zm10 0h6v-9h-6v9Zm0-16v4h6V4h-6Z"/></svg>
+            </button>
+            <button class="side-item" type="button" aria-label="Analytics" data-view="analytics">
+              <svg viewBox="0 0 24 24"><path d="M5 20V10m7 10V4m7 16v-7"/></svg>
+            </button>
+            <button class="side-item" type="button" aria-label="Team" data-view="team">
+              <svg viewBox="0 0 24 24"><path d="M16 20v-1.5A3.5 3.5 0 0 0 12.5 15h-5A3.5 3.5 0 0 0 4 18.5V20m6-9a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm6-1a3 3 0 0 0 0-6m4 10v-1.5a3.5 3.5 0 0 0-2.7-3.4"/></svg>
+            </button>
+            <button class="side-item" type="button" aria-label="Tasks" data-view="tasks">
+              <svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg>
+            </button>
+            <button class="side-item bottom" type="button" aria-label="Settings">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 1.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2H9.8V20a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L5 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3.8 14h-.2V11h.2a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L5 8l1.8-1.8.1.1a1.7 1.7 0 0 0 1.9.3A1.7 1.7 0 0 0 9.8 5v-.2H15V5a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 8l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v3H21a1.7 1.7 0 0 0-1.6 1Z"/></svg>
+            </button>
+          </aside>
+
+          <div class="app-main">
+            <header class="app-header">
+              <div>
+                <span class="workspace-label">Workspace</span>
+                <h2 id="app-title">Good morning, Alex</h2>
+              </div>
+              <div class="header-actions">
+                <button class="icon-button" type="button" aria-label="Search">
+                  <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+                </button>
+                <button class="icon-button notification" type="button" aria-label="Notifications">
+                  <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg>
+                </button>
+                <span class="profile">A</span>
+              </div>
+            </header>
+
+            <div class="metric-grid">
+              <article class="metric-card">
+                <div class="metric-top"><span>Active projects</span><span class="trend up">↗ 12%</span></div>
+                <strong>24</strong>
+                <div class="mini-chart" aria-hidden="true"><i style="height:35%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:65%"></i><i style="height:58%"></i><i style="height:78%"></i><i style="height:92%"></i></div>
+              </article>
+              <article class="metric-card">
+                <div class="metric-top"><span>Tasks completed</span><span class="trend up">↗ 8%</span></div>
+                <strong>148</strong>
+                <div class="progress-ring" aria-label="82 percent"><span>82%</span></div>
+              </article>
+              <article class="metric-card">
+                <div class="metric-top"><span>Team efficiency</span><span class="trend up">↗ 18%</span></div>
+                <strong>94%</strong>
+                <div class="people-row"><span>JL</span><span>MK</span><span>AR</span><span>+8</span></div>
+              </article>
+            </div>
+
+            <div class="content-grid">
+              <article class="chart-card">
+                <div class="card-header">
+                  <div><span>Overview</span><strong>$48,290</strong></div>
+                  <select id="range-select" aria-label="Chart range">
+                    <option value="week">This week</option>
+                    <option value="month">This month</option>
+                    <option value="year">This year</option>
+                  </select>
+                </div>
+                <div class="chart-wrap">
+                  <div class="y-labels"><span>60k</span><span>40k</span><span>20k</span><span>0</span></div>
+                  <svg class="line-chart" viewBox="0 0 540 180" preserveAspectRatio="none" role="img" aria-label="Revenue chart">
+                    <defs>
+                      <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#7c6ee6" stop-opacity=".25"/>
+                        <stop offset="100%" stop-color="#7c6ee6" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <g class="grid-lines"><line x1="0" y1="20" x2="540" y2="20"/><line x1="0" y1="72" x2="540" y2="72"/><line x1="0" y1="124" x2="540" y2="124"/><line x1="0" y1="176" x2="540" y2="176"/></g>
+                    <path class="area" d="M0 150 C55 145,75 118,115 122 S180 142,220 104 S280 88,320 92 S380 62,420 68 S490 38,540 34 L540 180 L0 180 Z"/>
+                    <path class="line" d="M0 150 C55 145,75 118,115 122 S180 142,220 104 S280 88,320 92 S380 62,420 68 S490 38,540 34"/>
+                    <circle cx="420" cy="68" r="5"/>
+                  </svg>
+                  <div class="x-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+                </div>
+              </article>
+
+              <article class="activity-card">
+                <div class="card-header"><span>Recent activity</span><button type="button" class="more-button" aria-label="More">•••</button></div>
+                <div class="activity-list">
+                  <div class="activity"><span class="activity-avatar lilac">JL</span><div><strong>Jane completed</strong><p>Homepage redesign</p></div><time>2m</time></div>
+                  <div class="activity"><span class="activity-avatar blue">MK</span><div><strong>Mike uploaded</strong><p>3 project files</p></div><time>18m</time></div>
+                  <div class="activity"><span class="activity-avatar peach">AR</span><div><strong>Anna commented</strong><p>Mobile prototype</p></div><time>1h</time></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="logo-strip" id="customers" aria-label="Trusted by teams">
+        <p>Trusted by ambitious teams worldwide</p>
+        <div class="customer-logos">
+          <span><b>◈</b> Northstar</span>
+          <span><b>✦</b> Vertex</span>
+          <span><b>●</b> Haptic</span>
+          <span><b>◆</b> Lumon</span>
+          <span><b>◒</b> Capsule</span>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-backdrop" id="signup-modal" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" aria-label="Close">×</button>
+        <span class="brand-mark modal-mark" aria-hidden="true"><span></span><span></span></span>
+        <h2 id="modal-title">Start building with Arc</h2>
+        <p>Create your workspace in under a minute.</p>
+        <form id="signup-form">
+          <label for="work-email">Work email</label>
+          <input id="work-email" type="email" placeholder="you@company.com" required />
+          <button class="primary-button" type="submit">Create free workspace <span>→</span></button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
